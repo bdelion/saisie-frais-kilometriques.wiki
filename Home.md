@@ -9,6 +9,6 @@ Welcome to the saisie-frais-kilometriques wiki!
 * https://fr.lipsum.com/
 ## Images
 * bibliothèque d'images : https://pixabay.com/
-* générateurs d'images : https://placeholder.com/ ou http://placem.at/ ou http://placeimg.com/
+* générateurs d'images : https://placeholder.com/ ou http://placem.at/ ou http://placeimg.com/ et plein d'autres ici https://designshack.net/articles/software/placeholder-image/
 
 et pour d'autres générateurs de contenu : https://loremipsum.io/
