@@ -14,3 +14,8 @@ Welcome to the saisie-frais-kilometriques wiki!
 * https://picsum.photos/
 
 et pour d'autres générateurs de contenu : https://loremipsum.io/
+
+## Generateur de nom
+* https://namelix.com
+* https://anadea.info
+* https://businessnamegenerator.com
